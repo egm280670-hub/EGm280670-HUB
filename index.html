@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>¿Que carta de clash royal te hace mas gay?</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(180deg, #fff0f7 0%, #f7e8ff 50%, #eef4ff 100%);
+      color: #2b1742;
+    }
+    header {
+      background: linear-gradient(135deg, #ff4fa3, #a855f7, #6366f1);
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.18);
+    }
+    header h1 {
+      margin: 0 0 10px;
+      font-size: 2rem;
+    }
+    header p {
+      margin: 0;
+      font-size: 1rem;
+      opacity: 0.96;
+    }
+    .container {
+      width: min(1200px, 92%);
+      margin: 24px auto;
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+    .card {
+      background: #ffffff;
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255,255,255,0.85);
+      border-radius: 22px;
+      padding: 20px;
+      box-shadow: 0 12px 30px rgba(126, 34, 206, 0.12);
+    }
+    .main-card h2 {
+      margin: 0 0 10px;
+      font-size: 1.5rem;
+      color: #7e22ce;
+    }
+    .main-card p {
+      line-height: 1.7;
+      margin-bottom: 14px;
+      color: #2b1742;
+      font-weight: 500;
+      opacity: 1;
+    }
+    .tag {
+      display: inline-block;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #ff69b4, #c084fc);
+      color: white;
+      font-weight: bold;
+      font-size: 0.9rem;
+      margin-right: 8px;
+      margin-top: 8px;
+    }
+    .kpis {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    .kpi h3 {
+      margin: 0;
+      font-size: 0.95rem;
+      color: #7c3aed;
+    }
+    .kpi p {
+      margin: 10px 0 0;
+      font-size: 1.8rem;
+      font-weight: bold;
+      color: #db2777;
+    }
+    .charts {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+    .chart-card h2, .text-card h2 {
+      margin-top: 0;
+      font-size: 1.12rem;
+      color: #5b21b6;
+    }
+    .text-card p, .text-card li {
+      color: #2b1742;
+      font-weight: 500;
+      opacity: 1;
+      line-height: 1.7;
+    }
+    .chart-wrap {
+      position: relative;
+      width: 100%;
+      height: 320px;
+    }
+    ul {
+      padding-left: 18px;
+      line-height: 1.7;
+    }
+    .footer-note {
+      text-align: center;
+      color: #6b21a8;
+      padding: 18px;
+      font-size: 0.95rem;
+    }
+
+    .main-card,
+    .text-card {
+      background: #ffffff !important;
+    }
+
+    .main-card h2,
+    .text-card h2 {
+      color: #4c1d95 !important;
+      opacity: 1 !important;
+    }
+
+    .main-card p,
+    .text-card p,
+    .text-card li {
+      color: #1f1235 !important;
+      opacity: 1 !important;
+      font-weight: 600;
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+      .kpis {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .charts {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 560px) {
+      header h1 { font-size: 1.45rem; }
+      .kpis { grid-template-columns: 1fr; }
+      .card { padding: 16px; }
+      .chart-wrap { height: 250px; }
+      .kpi p { font-size: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>¿Que carta de clash royal te hace mas gay?</h1>
+    <p>Comparativa responsiva entre Bárbaros de Élite, Mega Caballero, Leñador + Globo, Gólem y Gólem de Elixir</p>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <article class="card main-card">
+        <h2>¿Por qué elegí estas opciones?</h2>
+        <p>
+          Esta página compara cinco opciones muy conocidas de Clash Royale: <strong>Bárbaros de Élite</strong>, <strong>Mega Caballero</strong>, <strong>Leñador + Globo</strong>, <strong>Gólem</strong> y <strong>Gólem de Elixir</strong>. El objetivo es mostrar una visualización de datos llamativa y responsiva, usando una temática divertida para practicar diseño web adaptativo.
+        </p>
+        <span class="tag">Bárbaros de Élite</span>
+        <span class="tag">Mega Caballero</span>
+        <span class="tag">Leñador + Globo</span>
+        <span class="tag">Gólem</span>
+        <span class="tag">Gólem de Elixir</span>
+      </article>
+
+      <article class="card text-card">
+        <h2>Objetivo</h2>
+        <p>
+          Demostrar cómo una página web puede adaptarse a computadora, tablet y celular, reorganizando tarjetas y gráficas mientras compara distintas cartas y estrategias de Clash Royale.
+        </p>
+        <h2>Nota</h2>
+        <p>
+          Los datos mostrados son <strong>simulados con fines escolares</strong>, para presentar un ejemplo visual atractivo y funcional.
+        </p>
+      </article>
+    </section>
+
+    <section class="kpis">
+      <div class="card kpi">
+        <h3>Opciones comparadas</h3>
+        <p>5</p>
+      </div>
+      <div class="card kpi">
+        <h3>Más popular</h3>
+        <p>Mega Caballero</p>
+      </div>
+      <div class="card kpi">
+        <h3>Combo más agresivo</h3>
+        <p>Leñador + Globo</p>
+      </div>
+      <div class="card kpi">
+        <h3>Más tanque</h3>
+        <p>Gólem</p>
+      </div>
+    </section>
+
+    <section class="charts">
+      <article class="card chart-card">
+        <h2>Comparación general entre opciones</h2>
+        <div class="chart-wrap">
+          <canvas id="barChart"></canvas>
+        </div>
+      </article>
+
+      <article class="card chart-card">
+        <h2>Popularidad estimada</h2>
+        <div class="chart-wrap">
+          <canvas id="doughnutChart"></canvas>
+        </div>
+      </article>
+
+      <article class="card chart-card">
+        <h2>Rendimiento táctico</h2>
+        <div class="chart-wrap">
+          <canvas id="radarChart"></canvas>
+        </div>
+      </article>
+
+      <article class="card text-card">
+        <h2>Conclusión</h2>
+        <ul>
+          <li>La página se adapta a distintos dispositivos usando <strong>media queries</strong>.</li>
+          <li>Las gráficas cambian de tamaño gracias al diseño flexible del contenedor.</li>
+          <li>Se comparan varias cartas y estrategias con una visualización clara.</li>
+          <li>El contenido pasa de varias columnas a una sola en celular.</li>
+        </ul>
+        <p>
+          Con este proyecto se aplica el diseño responsivo y adaptativo dentro de una temática libre, comparando distintas opciones de Clash Royale de forma visual y entretenida.
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <div class="footer-note">
+    Proyecto escolar inspirado en Clash Royale • Página responsiva con HTML, CSS, JavaScript y Chart.js
+  </div>
+
+  <script>
+    const commonOptions = {
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: {
+        legend: { position: 'bottom' }
+      }
+    };
+
+    new Chart(document.getElementById('barChart'), {
+      type: 'bar',
+      data: {
+        labels: ['Bárbaros de Élite', 'Mega Caballero', 'Leñador + Globo', 'Gólem', 'Gólem de Elixir'],
+        datasets: [{
+          label: 'Nivel general',
+          data: [8, 9, 10, 8, 7],
+          backgroundColor: [
+            'rgba(255, 99, 132, 0.7)',
+            'rgba(192, 132, 252, 0.7)',
+            'rgba(59, 130, 246, 0.7)',
+            'rgba(244, 114, 182, 0.7)',
+            'rgba(139, 92, 246, 0.7)'
+          ],
+          borderRadius: 12
+        }]
+      },
+      options: commonOptions
+    });
+
+    new Chart(document.getElementById('doughnutChart'), {
+      type: 'doughnut',
+      data: {
+        labels: ['Bárbaros de Élite', 'Mega Caballero', 'Leñador + Globo', 'Gólem', 'Gólem de Elixir'],
+        datasets: [{
+          data: [18, 27, 24, 19, 12],
+          backgroundColor: [
+            'rgba(236, 72, 153, 0.8)',
+            'rgba(99, 102, 241, 0.7)',
+            'rgba(59, 130, 246, 0.75)',
+            'rgba(168, 85, 247, 0.75)',
+            'rgba(244, 114, 182, 0.75)'
+          ]
+        }]
+      },
+      options: commonOptions
+    });
+
+    new Chart(document.getElementById('radarChart'), {
+      type: 'radar',
+      data: {
+        labels: ['Ataque', 'Defensa', 'Presión', 'Tanque', 'Velocidad', 'Molestia'],
+        datasets: [
+          {
+            label: 'Bárbaros de Élite',
+            data: [8, 7, 8, 5, 9, 8],
+            backgroundColor: 'rgba(236, 72, 153, 0.12)',
+            borderColor: 'rgba(236, 72, 153, 0.9)',
+            pointBackgroundColor: 'rgba(236, 72, 153, 0.9)'
+          },
+          {
+            label: 'Mega Caballero',
+            data: [9, 9, 8, 8, 6, 9],
+            backgroundColor: 'rgba(99, 102, 241, 0.10)',
+            borderColor: 'rgba(99, 102, 241, 0.9)',
+            pointBackgroundColor: 'rgba(99, 102, 241, 0.9)'
+          },
+          {
+            label: 'Leñador + Globo',
+            data: [10, 5, 10, 4, 9, 10],
+            backgroundColor: 'rgba(59, 130, 246, 0.10)',
+            borderColor: 'rgba(59, 130, 246, 0.9)',
+            pointBackgroundColor: 'rgba(59, 130, 246, 0.9)'
+          },
+          {
+            label: 'Gólem',
+            data: [8, 8, 7, 10, 3, 7],
+            backgroundColor: 'rgba(168, 85, 247, 0.10)',
+            borderColor: 'rgba(168, 85, 247, 0.9)',
+            pointBackgroundColor: 'rgba(168, 85, 247, 0.9)'
+          },
+          {
+            label: 'Gólem de Elixir',
+            data: [7, 5, 9, 7, 7, 9],
+            backgroundColor: 'rgba(244, 114, 182, 0.10)',
+            borderColor: 'rgba(244, 114, 182, 0.9)',
+            pointBackgroundColor: 'rgba(244, 114, 182, 0.9)'
+          }
+        ]
+      },
+      options: commonOptions
+    });
+  </script>
+</body>
+</html>
